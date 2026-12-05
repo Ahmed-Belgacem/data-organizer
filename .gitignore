@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# env
+.env
+server/.env
+
+# build output
+client/dist/
+dist/
+
+# python
+__pycache__/
+*.pyc
+
+# logs
+*.log
+npm-debug.log*
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# stray err dumps
+*.err
+
+# raw data dumps (may contain client info)
+server/*.txt
